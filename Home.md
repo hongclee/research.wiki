@@ -1,0 +1,18 @@
+[Business Source Complete](https://lynx.lib.usm.edu/login?url=https://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=ehost&defaultdb=bth) This link opens in a new window
+Citations and selected full-text for scholarly business journals (some back to 1886 or the first issue published for that journal). Contains detailed author profiles for the 20,000 most-cited authors in the database.
+[Conference Board](https://lynx.lib.usm.edu/login?url=https://www.conference-board.org/publications/publicationdetail.cfm?publicationid=8466) This link opens in a new window
+Contains over 1,300 research reports and articles on business management, historical data for economic indicators, and economic data for over 100 countries.
+[Credo Reference](https://lynx.lib.usm.edu/login?url=http://search.credoreference.com) This link opens in a new window
+An online collection of ready-reference materials covering a range of topics.
+[EDGAR](https://www.sec.gov/edgar/search-and-access) This link opens in a new window
+The Electronic Data Gathering, Analysis, and Retrieval System (EDGAR) is the primary submission system for companies made freely available to the public via the Securities and Exchange Commission (SEC) and managed by the EDGAR Business Office. Users can search financial information of companies, research mutual funds, exchange-traded funds, variable annuities, and individuals.
+[IBISWorld](https://lynx.lib.usm.edu/login?url=https://my.ibisworld.com) This link opens in a new window
+The US Industry Reports Collection provides access to NAICS-based reports on more than 700 industries and the US Specialized Industry Reports Collection provides access to reports on more than 600 emerging and niche industries. information is based on official data sources, such as the U.S. Census Bureau, and the report format is consistent across all industries, allowing you to find answers quickly; compare and benchmark industry data and analysis; and cut and paste our information into your own reports and presentations.
+[JSTOR](https://lynx.lib.usm.edu/login?url=https://www.jstor.org) This link opens in a new window
+Contains full-text backfiles of core scholarly journals back to their first issues (some as far back as the 1800's) up to the last five years. There are over 4 million digitized pages from over 580 journals, with more titles being added constantly. Multidisciplinary collections cover the arts and sciences. Specialized collections cover business, ecology and botany, general science, language and literature, mathematics and statistics, and music.
+[NetAdvantage](https://lynx.lib.usm.edu/login?url=http://na.capitaliq.com/ip/SOMIS) This link opens in a new window
+Comprehensive source of business and investment information including bond guide, corporation records, dividend record, earnings guide, industry surveys (global), stock guide, stock reports, investment review, mutual fund reports, the Outlook, Register of Corporations, Directors & Executives, and Security Dealers of North America.
+[Nexis Uni (formerly LexisNexis Academic)](https://lynx.lib.usm.edu/login?url=http://www.nexisuni.com) This link opens in a new window
+Nexis Uni features more than 15,000 news, business and legal sources from LexisNexis.
+[Regional Business News](https://lynx.lib.usm.edu/login?url=https://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=ehost&defaultdb=bwh) This link opens in a new window
+Provides comprehensive full text for regional business publications (including titles from Crain Communications). Regional Business News has full text for more than 60 sources.
